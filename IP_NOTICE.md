@@ -8,7 +8,7 @@ Where an individual file carries an explicit licence, that file-level licence go
 
 Public availability does not place the material in the public domain and does not imply permission to misrepresent the research, remove attribution, present modified versions as the author’s work, or imply endorsement of derivative interpretations.
 
-Historical documents may contain superseded terminology, stronger speculative claims or development-stage wording. The current README, current-position note and current canonical research specifications govern present interpretation.
+Historical documents may contain earlier terminology, formulations or research hypotheses. The current README, current-position note and current canonical research specifications govern present interpretation.
 
 This repository does **not** contain the proprietary Collapse Aware AI™ Core Gold runtime, private scoring implementation, production thresholds, protected schemas, credentials or confidential deployment material.
 

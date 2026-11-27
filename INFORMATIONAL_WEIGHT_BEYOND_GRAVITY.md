@@ -1,6 +1,7 @@
-# Informational Weight Beyond Gravity — Historical Speculative Note
+# Informational Weight Beyond Gravity — Historical Research Note
 
-**Status:** Historical / speculative. Not part of the current canonical claim.  
+**Status:** Historical note on a proposed physical extension outside the current canonical claim.
+
 **Author / originator:** Marcos Verrell Moss Ross (M.R.)
 
 This file preserves an earlier physics-extension direction. The original text remains available in Git history.

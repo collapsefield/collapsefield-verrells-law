@@ -9,7 +9,7 @@ Verrell’s Law proposes a paradigm shift in how we understand memory, identity,
 
 Rather than considering these functions as brain-bound or stored locally, Verrell’s Law posits they arise through resonance-based access to a non-local electromagnetic information field . The brain is not a biological hard drive but a tuning mechanism , synchronizing with standing wave patterns or field imprints that exist beyond the local neural architecture.
 
-This framework aligns with research in quantum cognition, resonant neuroscience, and electromagnetic field theories of consciousness. While speculative, it offers testable pathways and invites collaboration across disciplines including neuroscience, physics, artificial intelligence, and philosophy.
+This framework aligns with research in quantum cognition, resonant neuroscience, and electromagnetic field theories of consciousness. It proposes ways to test its hypotheses and invites collaboration across neuroscience, physics, artificial intelligence and philosophy.
 
 The white paper outlines the foundational hypotheses, empirical support, experimental protocols, implications, and a roadmap for future investigation.
 
@@ -155,7 +155,7 @@ Supports panpsychist and neutral monist models; reframes the mind as a field int
 Empirical testing is still in early design stages.
 Field model is a conceptual synthesis rather than a defined physical entity.
 Current neuroscience lacks tools to directly observe non-local memory fields.
-Theoretical components such as morphic resonance remain speculative.
+Proposed mechanisms such as morphic resonance require independent experimental evidence.
 However, the modular nature of the hypotheses allows falsifiability, and several components (gamma modulation, QRNG drift, synchrony tests) are already technically feasible.
 
 🛫 Research Roadmap

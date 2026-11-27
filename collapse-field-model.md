@@ -10,7 +10,7 @@ The model uses the term collapse in a broader structural sense:
 
 > an unresolved field of possible states becomes selected, stabilised, and carried forward through observation, constraint, memory, and feedback.
 
-This makes the framework applicable as a model of informational selection without depending on unproven claims about quantum biology, non-local memory storage, or consciousness as a completed physics theory.
+The framework models informational selection independently of hypotheses about quantum biology, non-local memory storage or the physics of consciousness.
 
 ---
 
@@ -64,7 +64,7 @@ Observation, memory, constraint, and feedback influence which state becomes sele
 
 This layer is compatible with classical systems theory, cybernetics, path dependence, and adaptive behaviour.
 
-### Layer 3 — Speculative Physics Layer
+### Layer 3 — Physical Hypotheses
 
 This layer explores whether memory, observation, and collapse may have deeper physical relevance.
 
@@ -128,9 +128,8 @@ The Collapse Field Model does not currently claim:
 - that LLMs perform quantum collapse
 - that CAAI eliminates hallucination
 - that Verrell’s Law replaces quantum mechanics
-- that speculative physics claims are required for the software to function
 
-These stronger interpretations may be discussed separately as hypotheses, but they are not required for the engineering model.
+The engineering model can be evaluated independently of the physical and consciousness hypotheses.
 
 ---
 
@@ -180,9 +179,7 @@ The engineering layer can be tested now.
 
 The systems layer can be compared with existing theories of feedback, path dependence, and state-dependent behaviour.
 
-The speculative physics layer should remain clearly labelled as theoretical unless or until formal equations and experimental evidence are produced.
-
-This separation protects the useful engineering work from being confused with broader speculative claims.
+The physical hypotheses require formal models and experimental evidence in the systems they describe. The engineering model can be assessed through controlled software tests.
 
 ---
 

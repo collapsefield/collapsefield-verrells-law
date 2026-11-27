@@ -170,7 +170,7 @@ The current framework does not require established:
 - one physical carrier shared across all domains;
 - software behaviour as proof of a law of nature.
 
-Historical or explicitly speculative material remains preserved for provenance but does not override the current claim boundaries.
+Historical formulations and research extensions document the development of the framework. The current research notes define its claim boundaries.
 
 ---
 

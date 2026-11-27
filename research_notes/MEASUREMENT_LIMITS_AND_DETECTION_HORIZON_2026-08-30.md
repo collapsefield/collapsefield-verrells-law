@@ -155,7 +155,7 @@ That question can be tested wherever retained state and selection are already me
 
 Only after a reproducible effect is established independently does it become useful to ask whether the known variables fully explain it or whether a new measurement channel is required.
 
-This ordering protects the research programme from becoming mechanism-first speculation.
+This ordering makes a reproducible effect the starting point for comparing possible mechanisms.
 
 ---
 
@@ -180,7 +180,7 @@ That makes it an engineering test environment for retained-state selection, not 
 - [Retained-State Selection Framework](../RETAINED_STATE_SELECTION_FRAMEWORK.md)
 - [Mathematical Foundations and Falsification Protocol v1.0](../VERRELLS_LAW_MATHEMATICAL_FOUNDATIONS_AND_FALSIFICATION_PROTOCOL_v1.0.md)
 - [Retained-State Selection Benchmark v0.1](../RETAINED_STATE_SELECTION_BENCHMARK_v0.1.md)
-- [Speculative Extensions](../SPECULATIVE_EXTENSIONS.md)
+- [Exploratory Extensions](../SPECULATIVE_EXTENSIONS.md)
 
 ---
 

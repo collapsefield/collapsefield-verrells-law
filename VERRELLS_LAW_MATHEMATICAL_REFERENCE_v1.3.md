@@ -15,7 +15,7 @@ This reference should be read alongside:
 - `RETAINED_STATE_SELECTION_FRAMEWORK.md`
 - `FALSIFIABLE_MEMORY_BIAS_ESTIMATOR.md`
 - `FALSIFICATION_CONDITIONS.md`
-- `SPECULATIVE_EXTENSIONS.md`
+- [Exploratory Extensions](SPECULATIVE_EXTENSIONS.md)
 
 ---
 
@@ -186,7 +186,7 @@ If the retained-state term does not improve prediction beyond the baseline condi
 
 This mathematical reference does not assert a physical tensor extension.
 
-Field activity, quantum interpretations, or deeper physical substrates belong in `SPECULATIVE_EXTENSIONS.md` and are not required for the retained-state selection framework.
+[Exploratory Extensions](SPECULATIVE_EXTENSIONS.md) discusses field activity, quantum interpretations and possible physical substrates. The retained-state selection framework can be evaluated independently of those hypotheses.
 
 ---
 

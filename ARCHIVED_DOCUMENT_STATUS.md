@@ -4,7 +4,7 @@
 
 This repository preserves the public development trail for Verrell’s Law.
 
-Some files contain earlier exploratory wording, stronger speculative language, older mathematical attempts, or provisional field-memory terminology. These documents are intentionally preserved for authorship, provenance, and research-continuity reasons.
+The archive preserves earlier formulations, mathematical drafts and field-memory research for authorship, provenance and research continuity.
 
 They should not be read as hidden, deleted, or abandoned material. They are part of the public record showing how the framework developed over time.
 
@@ -77,7 +77,7 @@ For the present framework, start with:
 6. `FALSIFIABLE_MEMORY_BIAS_ESTIMATOR.md`
 7. `FALSIFICATION_CONDITIONS.md`
 8. `CAAI_ENGINEERING_AND_VERRELLS_LAW_RESEARCH_BOUNDARY.md`
-9. `SPECULATIVE_EXTENSIONS.md`
+9. [Exploratory Extensions](SPECULATIVE_EXTENSIONS.md)
 
 These documents define the present boundary between:
 
@@ -117,7 +117,7 @@ It is not:
 
 The archive is kept transparent by design.
 
-Older documents are not removed simply because the framework has matured. Instead, current-status notes identify which materials are authoritative, supporting, historical or speculative.
+The archive retains older documents as the framework develops. Current-status notes identify which documents define the framework, provide supporting material or record earlier work and research extensions.
 
 This protects the authorship trail while keeping public interpretation disciplined and technically bounded.
 

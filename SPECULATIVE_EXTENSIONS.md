@@ -1,14 +1,14 @@
-# Speculative Extensions
+# Exploratory Extensions
 
 ## Status
 
-This file is a quarantine boundary for ideas that are not part of the current established claim of Verrell's Law.
+This note records proposed research extensions beyond the current scope of Verrell's Law.
 
 The current public form of Verrell's Law is:
 
 > a falsifiable retained-state selection framework.
 
-The speculative material below is not required for that framework to stand.
+Each extension raises a separate research question and requires its own evidence.
 
 ---
 

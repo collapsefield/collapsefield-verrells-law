@@ -2,7 +2,7 @@
 
 **Author / originator:** Marcos Verrell Moss Ross (M.R.)  
 **Status:** Public clarification note  
-**Updated:** 14 September 2026
+**Updated:** 27 November 2026
 
 ---
 
@@ -52,21 +52,19 @@ A deliberately engineered selector is therefore not independent evidence that th
 
 ---
 
-## Two errors this boundary prevents
+## How to evaluate each claim
 
-### 1. Treating CAAI as dependent on speculative physics
+### CAAI software behaviour
 
-CAAI does not require a universal field-memory mechanism, consciousness physics or quantum-collapse hypothesis in order to be evaluated as software.
+Controlled software tests can show how retained history affects selection among permitted actions under the tested conditions. This evaluation is independent of physical hypotheses.
 
-### 2. Treating software conformance as scientific proof
+### Verrell's Law research claims
 
-A successful CAAI test can demonstrate useful governed retained-state selection in software. It cannot by itself establish a universal biological or physical law.
+Evaluate each scientific claim against evidence from the system it describes. Hypotheses about field memory, consciousness or quantum collapse require independent empirical tests in the relevant domain.
 
 ---
 
 ## Current public position
-
-> **CAAI proves or fails as engineering. Verrell's Law proves or fails as research. They are connected historically, but their evidence must not be silently interchanged.**
 
 Current engineering authority:
 

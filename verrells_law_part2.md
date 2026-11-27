@@ -9,7 +9,7 @@
 
 ## Why this file remains
 
-This file preserves the development trail of an earlier article connecting Verrell's Law, AI continuity, memory-weighted selection and speculative field-memory ideas.
+This file preserves the development trail of an earlier article connecting Verrell's Law, AI continuity, memory-weighted selection and field-memory hypotheses.
 
 The original wording remains available in Git history for provenance. It should **not** be treated as the current canonical statement of Verrell's Law.
 
@@ -32,7 +32,7 @@ The current framework does not require:
 - modification of general relativity;
 - software behaviour as proof of a natural law.
 
-Earlier discussion of wider field-memory or consciousness mechanisms is historical/speculative unless independently measured.
+The earlier article discusses possible field-memory and consciousness mechanisms. Those mechanisms require independent measurement.
 
 ---
 

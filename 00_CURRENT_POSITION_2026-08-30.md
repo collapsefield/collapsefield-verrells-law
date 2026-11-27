@@ -40,7 +40,7 @@ A null result is evidence about the tested regime. Lack of detection is not evid
 
 ## Engineering boundary
 
-Collapse Aware AI™ can be evaluated as software without accepting Verrell’s Law or any speculative physical interpretation.
+Collapse Aware AI™ can be evaluated directly through controlled software tests. The research claims of Verrell’s Law and its physical hypotheses are evaluated independently.
 
 The engineering principle remains:
 

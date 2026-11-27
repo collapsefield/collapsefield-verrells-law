@@ -3,7 +3,7 @@
 **Author / originator:** Marcos Verrell Moss Ross (M.R.)  
 **Status:** Current public research interpretation
 
-This note separates the present research position from commercial software material and from historical speculative wording preserved elsewhere in the repository.
+This note states the current research position. The repository also records earlier formulations, and the commercial software has its own engineering evidence.
 
 ---
 

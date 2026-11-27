@@ -51,18 +51,16 @@ These remain active research topics and are not claimed as proven facts.
 
 ---
 
-### Layer 3 — Speculative Physics Hypotheses
+### Layer 3 — Physical Hypotheses
 
-These are the most speculative parts of the framework.
-
-Examples:
+This line of research asks whether physical mechanisms contribute to retained-state effects. It covers the following topics.
 
 - field-based memory effects
 - informational field interpretations
 - wider collapse-bias mechanisms in nature
 - non-local or partially distributed memory concepts
 
-These should be treated as hypotheses under investigation, not established scientific conclusions.
+Each proposed mechanism requires independent empirical evidence in the system it describes.
 
 ---
 
@@ -81,8 +79,7 @@ Public readers should distinguish between:
 
 - established science
 - engineering demonstrations
-- theoretical hypotheses
-- speculative research directions
+- proposed mechanisms and open research questions
 
 ---
 

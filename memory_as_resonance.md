@@ -129,11 +129,7 @@ This reframes memory as a dynamical reconstruction problem, potentially involvin
 
 Status
 
-This interpretation should be treated as a theoretical and interpretive framework, not an experimentally settled doctrine.
-
-Its stronger field-based extensions remain speculative.
-
-Its weaker claims — that memory is reconstructive, distributed, state-dependent, and shaped by prior bias — are broadly compatible with existing neuroscience, cognitive science, and dynamical-systems approaches.
+This model describes memory as reconstructive, distributed, state-dependent and shaped by prior bias. Those properties are broadly compatible with existing neuroscience, cognitive science and dynamical-systems approaches. The proposed role of fields in recall requires direct experimental evidence.
 
 Closing
 

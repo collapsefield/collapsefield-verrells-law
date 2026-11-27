@@ -4,9 +4,9 @@
 >
 > Some terminology and framing in this version reflects an earlier exploratory stage of Verrell’s Law, including stronger language around field-indexed consciousness, resonance, non-local information, gamma-wave tuning, and collapse bias.
 >
-> The current preferred framing is more cautious and technically bounded: Verrell’s Law is treated as a developing retained-state selection framework around memory, information, observation, weighting, reconstruction, and path-dependent selection behaviour.
+> The current research programme develops a retained-state selection framework around memory, information, observation, weighting, reconstruction and path-dependent selection.
 >
-> Any physical-field, consciousness-related, non-local memory, gamma-wave, or quantum-collapse language in this document should be read as speculative research framing from the earlier development trail, not as a final scientific claim, completed proof, or required basis for Collapse Aware AI.
+> This paper records earlier hypotheses about physical fields, consciousness, non-local memory, gamma waves and quantum collapse. Those hypotheses require their own empirical evidence. Collapse Aware AI can be evaluated independently through software tests.
 >
 > For the current public position, see `PUBLIC_READER_START_HERE.md`, `ARCHIVED_DOCUMENT_STATUS.md`, `VERRELLS_LAW_WHITE_PAPER_v2.0_RETAINED_STATE_SELECTION.md`, and `CAAI_ENGINEERING_AND_VERRELLS_LAW_RESEARCH_BOUNDARY.md`.
 
@@ -27,7 +27,7 @@ Rather than considering these functions as strictly brain-bound or purely stored
 
 This framework does **not** claim that all thoughts and memories are stored entirely outside the brain, nor that the brain plays no storage role. Its claim is narrower: that recall, identity, and conscious access may involve both local neural processes and resonance with broader informational structure.
 
-This framework aligns with research in quantum cognition, resonant neuroscience, and electromagnetic field theories of consciousness. While speculative, it offers testable pathways and invites collaboration across disciplines including neuroscience, physics, artificial intelligence, and philosophy.
+This framework aligns with research in quantum cognition, resonant neuroscience, and electromagnetic field theories of consciousness. It proposes ways to test its hypotheses and invites collaboration across neuroscience, physics, artificial intelligence and philosophy.
 
 The white paper outlines the foundational hypotheses, empirical support, experimental protocols, implications, and a roadmap for future investigation.
 

@@ -181,7 +181,7 @@ The publication includes minimal cross-reference updates and adjacent annotation
 7. `PUBLIC_READER_START_HERE.md`: add the supplement to reading order and retain “not established physics”.
 8. Repository About descriptions (separate metadata edits; not part of this file commit):
    - Main research archive: **“Verrell’s Law: a proposed, falsifiable retained-state selection framework. Not established physics.”**
-   - Historical tensor archive: **“Historical speculative physics extension of Verrell’s Law; not part of the current canonical framework.”**
+   - Historical tensor archive: **“Historical physics extension of Verrell’s Law outside the scope of the current canonical framework.”**
 
 Maintain the separation between the scientific research archive and unrelated software engineering or outreach materials. No engineering repositories or runtime packages are within the scope of this clarification.
 

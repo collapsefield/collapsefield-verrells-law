@@ -151,7 +151,7 @@ Within the current Verrell’s Law boundary, the disciplined position remains:
 
 A field-based contribution would have to be demonstrated through measurable quantities, controlled perturbation, repeatable effects and predictive power beyond ordinary retained-state variables.
 
-This note therefore treats electromagnetic fields as known physical participants in atomic and molecular behaviour, while leaving any stronger retained-state or memory claim explicitly unproven.
+Electromagnetic fields participate in atomic and molecular behaviour. Identifying a retained-state or memory effect would require measurements that distinguish it from ordinary field behaviour.
 
 ---
 
@@ -226,7 +226,7 @@ This research note does not modify its variables, estimator, sign conventions, i
 
 For the current field boundary, see:
 
-- [`SPECULATIVE_EXTENSIONS.md`](../SPECULATIVE_EXTENSIONS.md)
+- [Exploratory Extensions](../SPECULATIVE_EXTENSIONS.md)
 - [`RETAINED_STATE_MECHANISM_AND_FIELD_BOUNDARY.md`](../RETAINED_STATE_MECHANISM_AND_FIELD_BOUNDARY.md)
 
 Where this note conflicts with those documents or the canonical specification, the canonical specification and current boundary documents govern.

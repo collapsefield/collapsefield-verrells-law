@@ -37,7 +37,7 @@ The present emphasis is the explicit treatment of retained history as a candidat
 
 ## 3. Historical development record
 
-Earlier public work explored stronger or more speculative ideas, including:
+Earlier public work explored a wider range of research questions, including the following.
 
 - memory-weighted collapse language;
 - observer-conditioned informational bias;
@@ -114,7 +114,7 @@ Suggested research citation:
 
 > **Ross, Marcos Verrell Moss (M.R.). Verrell’s Law — retained-state selection research framework.**
 
-When referring to an older speculative document, cite that document and its date so the historical context is clear.
+When referring to an earlier formulation, cite the document and its date so the historical context is clear.
 
 When referring to Collapse Aware AI™, treat it as the separate engineering programme rather than as scientific proof of the law.
 

@@ -1,6 +1,7 @@
 # Ψ Tensor Framework — Historical Verrell's Law Extension
 
-**Status:** Historical / speculative tensor formulation. Not current canonical physics.  
+**Status:** Historical tensor formulation outside the current canonical framework.
+
 **Author / originator:** Marcos Verrell Moss Ross (M.R.)
 
 This path is retained so historical citations and repository chronology do not break. The original v1.0 text remains available in Git history.

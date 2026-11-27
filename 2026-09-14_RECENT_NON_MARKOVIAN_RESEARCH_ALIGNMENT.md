@@ -196,7 +196,7 @@ Geometric phase and geometric signatures of non-Markovianity are already establi
 
 ## 4. Strongest mathematical move now: nested multitime model comparison
 
-The cleanest next mathematical step is not to add more speculative structure. It is to formalize the proposal as a nested comparison:
+The next mathematical step is to formalize the proposal as a nested comparison.
 
 ```text
 M0: best conventional multitime model
